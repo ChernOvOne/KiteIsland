@@ -1,0 +1,41 @@
+name: Something does not work
+description: The island does not behave the way you expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read these reports. Do not attach personal data: messages, addresses, phone numbers, keys, pictures with other people’s names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did and what came out. If you asked by voice, write the phrase.
+    validations:
+      required: true
+  - type: textarea
+    id: wanted
+    attributes:
+      label: What you expected
+  - type: input
+    id: version
+    attributes:
+      label: Kite Dynamic version
+      description: Settings, About
+      placeholder: 0.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: There is no personal data in the text or pictures
+          required: true

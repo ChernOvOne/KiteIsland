@@ -1,0 +1,47 @@
+# What goes online and what stays on your computer
+
+[Back to the description](../../README.en.md) &nbsp;&nbsp; [Русский](../privacy.md)
+
+In short: your speech, screenshots, clipboard, notes and messages stay with you. The island goes online for the weather, exchange rates and updates, and when you ask for something that needs it.
+
+## Stays on your computer
+
+| What | How it is kept |
+| --- | --- |
+| Your voice | Recognised on this computer. The sound is not saved. |
+| Clipboard | The history is encrypted. Passwords from password managers are not remembered. |
+| Screenshots | Recent screenshots are encrypted. A screenshot becomes a file when you save it. |
+| Text from a picture | Windows itself reads it. |
+| Screen recordings | Ordinary MP4 files in your Videos folder. |
+| Shelf | The list is encrypted, the files stay where they are. |
+| Messages | Taken from Windows notifications and kept only in memory until they are read. They never go to the disk or to an AI. |
+| Notes and reminders | A file on this computer. |
+| Conversations with your own AI | The model runs on this computer and sends nothing anywhere. |
+| Keys for AI services | Windows keeps them in Credential Manager. |
+
+## Goes online by itself
+
+| Why | Where and what |
+| --- | --- |
+| Weather | The MET Norway forecast service gets a place accurate to a kilometre. You choose the town; it is not guessed from the network. |
+| Exchange rates | The rates of the Bank of Russia are downloaded. The amount you count is never sent. |
+| Updates | The island asks whether a new version is out. |
+
+Don’t need the weather? Turn the module off, and it stops completely.
+
+## Goes online only when you ask
+
+- **Search, sites and video.** “Search the web” opens a results page in the browser, “open the site” checks whether the address exists, “play on youtube” looks for a clip on YouTube.
+- **A reply in a messenger.** Telegram itself sends it.
+- **Downloading your own AI.** The model (Hugging Face or ModelScope) and the engine (GitHub) are downloaded once. After that no internet is needed.
+
+## If you connected an AI service
+
+Until you connect an AI service yourself, the island does not contact any of them. Once you have connected Gemini, Groq, OpenRouter, Claude, ChatGPT, DeepSeek or another service:
+
+- it gets the text of your question and the files you attached;
+- selected text goes there only after you choose what to do with it;
+- requests to the assistant go only as text. The computer understands ordinary ones itself, and you choose who reads the rest, your own AI or the service. The sound never goes;
+- what the service does with this depends on its own rules. For example, with free access to Gemini, Google may use your requests for its products.
+
+To send nothing at all, download your own AI and choose “Own only” in the Assistant section, or do not connect a service.

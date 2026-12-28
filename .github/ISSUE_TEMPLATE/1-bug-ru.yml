@@ -1,0 +1,41 @@
+name: Что-то не работает
+description: Островок ведёт себя не так, как вы ждали
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Обращения видны всем. Не прикладывайте личные данные: переписку, адреса, телефоны, ключи, снимки с чужими именами.
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось
+      description: Что вы делали и что вышло. Если просили голосом, напишите фразу.
+    validations:
+      required: true
+  - type: textarea
+    id: wanted
+    attributes:
+      label: Чего вы ждали
+  - type: input
+    id: version
+    attributes:
+      label: Версия Kite Dynamic
+      description: Настройки, раздел «О программе»
+      placeholder: 0.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Перед отправкой
+      options:
+        - label: В тексте и на картинках нет личных данных
+          required: true

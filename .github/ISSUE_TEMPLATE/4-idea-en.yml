@@ -1,0 +1,15 @@
+name: Suggest an idea
+description: What is missing or could be easier
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+      description: Tell us what you do and what you are missing.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How you manage now

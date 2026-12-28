@@ -1,0 +1,41 @@
+# What’s new
+
+[Back to the description](../../README.en.md) &nbsp;&nbsp; [Русский](../../CHANGELOG.md)
+
+## 0.2.0, December 27, 2026
+
+**An assistant with a voice.** Call it with a shortcut or by name; your computer recognises the speech itself. It opens and closes programs, tabs and files, plays songs, films and clips, changes the volume, sets timers and answers about the weather. When it needs to ask, it asks and listens for the answer.
+
+**Messages.** News from Telegram, Discord and other messengers arrives on the island as a card. In Telegram you can answer right there: by text, dictation or a voice message. The assistant asks before it sends by voice.
+
+**Screenshots and recording.** Capture an area, a window or the screen, add notes and reliably hide private details. Record video with sound and with the last seconds before the start. Read QR codes and text from the screen.
+
+**Notes, reminders, alarms and timers.** Checklists, repeat by days, alerts on top of windows.
+
+**The shelf.** Set files aside on the island and later drag them into any program.
+
+**The clipboard.** A history of what you copied, with search, editing and pins.
+
+**Console and text.** One line to count, convert money, find and ask. Spelling and keyboard layout in any program.
+
+**AI, if you want it.** Your own, which works on your computer without the internet, or a service with a key.
+
+**Sound.** Volume and a device for each program, names for microphones and speakers.
+
+**Weather.** The forecast by the hour and for the week, living icons in the capsule.
+
+**Music.** More players, like, download, seeking by voice, a volume of its own, five looks.
+
+**Looks.** Twenty themes, eighteen bodies, your own mixes, a capsule edge that moves to the music. Work, Capture and Games sections and ten panel layouts.
+
+**Comfort.** A new installer and a first setup, a Help section, a search through the settings. The program is now meant for Windows 10 too, but has not been tested on a real computer with it yet.
+
+## 0.1.0, December 26, 2026
+
+The first release.
+
+- A capsule at the top edge of the screen, attached or floating.
+- A panel with blocks you move with the mouse.
+- Music: cover, time, seeking and player buttons.
+- Processor and memory load.
+- Russian and English, start with Windows, updates.

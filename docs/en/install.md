@@ -1,0 +1,46 @@
+# Installing, updating and removing
+
+[Back to the description](../../README.en.md) &nbsp;&nbsp; [Русский](../install.md)
+
+## What you need
+
+- Windows 10 (21H2 and later) or Windows 11, 64-bit. The island has been tested on Windows 11, but not yet on a real computer with Windows 10.
+- About 165 MB to download. Speech recognition is already inside, which is why the file is this big.
+- Speech recognition takes about 350 MB of memory while you talk to the assistant.
+- Your own AI, if you want it: another 1.2 or 2.7 GB on the disk. The exact model needs a graphics card with at least 4 GB of memory.
+
+## Install
+
+1. Open the [latest release](https://github.com/ChernOvOne/KiteIsland/releases/latest) and download the file that ends with `setup.exe`.
+2. Open it. Windows may show a blue window, “Windows protected your PC”: the program does not have a paid signature yet. Click “More info”, then “Run anyway”.
+3. Click “Install”. Administrator rights are not needed, and it takes less than a minute.
+4. Go through the short setup: language, look, town, screenshots, the assistant’s name and your own AI. You can skip it and come back later: General, First setup.
+
+<img src="../../images/en/install.webp" alt="The Kite Dynamic installer">
+
+<img src="../../images/en/setup.webp" alt="First setup: the assistant’s name and the microphone">
+
+“Choose a folder” opens a plain installer where you can pick another place.
+
+## Check the file
+
+Each release lists SHA-256 checksums. To compare, open PowerShell in the folder with the file and run:
+
+```powershell
+Get-FileHash .\KiteDynamic_0.2.0_x64-setup.exe
+```
+
+The `Hash` line must match the one in the release description. Upper and lower case do not matter.
+
+## Update
+
+The island checks for a new version by itself: soon after it starts, and then every few hours. An update is installed when you press “Update”. To check yourself, open About in the settings.
+
+If the island is already installed and you want to update it by hand, the small `update.exe` file from the same release is enough: it does not contain speech recognition, which is already on your computer. On a new computer, use `setup.exe`.
+
+## Remove
+
+Open Windows Settings, Apps, find Kite Dynamic and choose Uninstall.
+
+- Speech recognition and your own AI are removed together with the program.
+- Settings, notes and history stay in case you come back. To erase them too, tick “Delete the application data” in the uninstall window.
