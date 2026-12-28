@@ -74,6 +74,23 @@ By default the volume of whatever is playing changes. “Master” changes the w
 
 A program closes as if you clicked its close button: if something is unsaved, it asks.
 
+## Computer
+
+- “shut down the computer”
+- “shut down the computer in an hour”
+- “restart the computer”
+- “cancel the shutdown”
+- “keep the computer awake”
+- “turn off the screen”
+- “brightness 70”
+- “turn on wifi”
+- “how much free space on the disk”
+- “empty the recycle bin”
+- “what starts with windows”
+- “remove Steam from startup”
+
+It asks before shutting down, restarting and emptying the bin. Screens are counted from left to right, and you can simply say “main”.
+
 ## Browser and tabs
 
 - “close the youtube tab”
@@ -225,4 +242,4 @@ Make a command for a program, folder, site, action or ready text in the settings
 
 ## What it will not do
 
-It will not delete files, shut down the computer or touch your VPN, even if asked. It will not send a message or a file without your consent. It does not click buttons or fill in forms on web pages.
+It will not delete your files or touch your VPN, even if asked. It shuts down the computer and empties the bin only after you say yes. It will not send a message or a file without your consent. It does not click buttons or fill in forms on web pages.

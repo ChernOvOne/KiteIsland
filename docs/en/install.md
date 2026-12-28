@@ -27,14 +27,14 @@
 The release page shows a SHA-256 checksum next to each file. To compare, open PowerShell in the folder with the file and run:
 
 ```powershell
-Get-FileHash .\KiteDynamic_0.4.0_x64-setup.exe
+Get-FileHash .\KiteDynamic_0.5.0_x64-setup.exe
 ```
 
 The `Hash` line must match the one on the release page. Upper and lower case do not matter.
 
 ## Update
 
-The island checks for a new version by itself: soon after it starts, and then every few hours. An update is installed when you press “Update”. To check yourself, open About in the settings.
+The island checks for a new version by itself: right after it starts, and then every few hours. If it finds one at startup, it installs it: a window shows the progress and what is new, and a few seconds later the island is back, already updated. It waits while you play, record or talk to the assistant. If the computer has been on for a long time, say “check for updates” or open About in the settings, where you can also turn off updating at startup.
 
 If the island is already installed and you want to update it by hand, the small `update.exe` file from the same release is enough: it does not contain speech recognition, which is already on your computer. On a new computer, use `setup.exe`.
 

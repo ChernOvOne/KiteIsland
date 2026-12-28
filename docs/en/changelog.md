@@ -2,6 +2,18 @@
 
 [Back to the description](../../README.en.md) &nbsp;&nbsp; [Русский](../../CHANGELOG.md)
 
+## 0.5.0, December 28, 2026
+
+- **The computer by voice.** “Shut down the computer in an hour”, “brightness 70”, “keep the computer awake”, “how much free space on the disk”, “empty the recycle bin”. It asks and shows a countdown before shutting down. The same is available as a section of the island.
+- **Windows.** “Move Chrome to the second screen”, “Chrome left, Telegram right”, “open a new tab on the second screen”.
+- **Startup.** “What starts with Windows”, “remove Steam from startup”.
+- **Telegram stays where it is.** Messages are sent without bringing it in front of other windows. You see photos of the people you write to.
+- **Rewrite a message.** Before it is sent, say “record again” or “add that I will be late”.
+- **Answer the assistant without its name.** It asks, you simply answer.
+- **Lighter.** The capsule with weather and music uses noticeably less processor time, and during a game the built-in AI stays off the graphics card until you ask for it.
+- **Monitors are counted from left to right.** “Do the same on the second one” now works too.
+- **Updates install themselves.** At startup a window shows the progress and what is new, and a few seconds later the island is back, already updated. To check by hand, say “check for updates”.
+
 ## 0.4.0, December 28, 2026
 
 - **Answers from the web.** “Search the web for a pancake recipe”: the answer with its sources appears on the island, without a browser.

@@ -26,7 +26,7 @@ In short: your speech, screenshots, clipboard, notes and messages stay with you.
 | --- | --- |
 | Weather | The MET Norway forecast service gets a place accurate to a kilometre. You choose the town; it is not guessed from the network. |
 | Exchange rates | The rates of the Bank of Russia are downloaded. The amount you count is never sent. |
-| Updates | The island asks whether a new version is out. |
+| Updates | The island asks whether a new version is out and downloads it. |
 
 Don’t need the weather? Turn the module off, and it stops completely.
 

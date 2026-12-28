@@ -64,7 +64,7 @@ The island can hide when a game takes the whole screen. Modules you do not need 
 
 ### What will the assistant refuse to do?
 
-It will not delete files, shut down the computer, touch your VPN or send a message without your consent.
+It will not delete your files or touch your VPN. It shuts down the computer, empties the bin or sends a message only with your consent.
 
 ### Can I see the source code?
 
