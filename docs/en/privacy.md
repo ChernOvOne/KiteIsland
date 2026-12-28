@@ -14,7 +14,8 @@ In short: your speech, screenshots, clipboard, notes and messages stay with you.
 | Text from a picture | Windows itself reads it. |
 | Screen recordings | Ordinary MP4 files in your Videos folder. |
 | Shelf | The list is encrypted, the files stay where they are. |
-| Messages | Taken from Windows notifications and kept only in memory until they are read. They never go to the disk or to an AI. |
+| Messages | Taken from Windows notifications and kept only in memory until they are read. They never go to the disk. By default the AI on this computer makes the digest. |
+| Assistant memory | A file on this computer: the latest actions, your own words and what you asked to remember. It holds no message texts and is never sent to an AI service. |
 | Notes and reminders | A file on this computer. |
 | Conversations with your own AI | The model runs on this computer and sends nothing anywhere. |
 | Keys for AI services | Windows keeps them in Credential Manager. |
@@ -31,6 +32,7 @@ Don’t need the weather? Turn the module off, and it stops completely.
 
 ## Goes online only when you ask
 
+- **Answers from the web.** When an answer needs the web, a short query such as “pancake recipe” goes to the Tavily search service or to Wikipedia. Under its terms Tavily may store queries and use them for training. The assistant’s memory, messages and files are not sent there. You can turn this off in the Assistant section, the AI tab.
 - **Search, sites and video.** “Search the web” opens a results page in the browser, “open the site” checks whether the address exists, “play on youtube” looks for a clip on YouTube.
 - **A reply in a messenger.** Telegram itself sends it, and you do not sign in to your account on the island.
 - **A file or a screenshot in a chat.** Also through Telegram itself, and only after you press Send or agree aloud. For Discord the island only opens the chat and puts the file on the clipboard; you paste it.
@@ -41,6 +43,7 @@ Don’t need the weather? Turn the module off, and it stops completely.
 Until you connect an AI service yourself, the island does not contact any of them. Once you have connected Gemini, Groq, OpenRouter, Claude, ChatGPT, DeepSeek or another service:
 
 - it gets the text of your question and the files you attached;
+- the texts of new messages and the names go there only if you chose the service for the digest yourself and asked “what did I miss”;
 - selected text goes there only after you choose what to do with it;
 - requests to the assistant go only as text. The computer understands ordinary ones itself, and you choose who reads the rest, your own AI or the service. The sound never goes;
 - what the service does with this depends on its own rules. For example, with free access to Gemini, Google may use your requests for its products.

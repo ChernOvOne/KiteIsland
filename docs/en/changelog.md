@@ -2,6 +2,17 @@
 
 [Back to the description](../../README.en.md) &nbsp;&nbsp; [Русский](../../CHANGELOG.md)
 
+## 0.4.0, December 28, 2026
+
+- **Answers from the web.** “Search the web for a pancake recipe”: the answer with its sources appears on the island, without a browser.
+- **Assistant memory.** It remembers what it did, understands “one more time” and “undo”, keeps facts and your own words for commands.
+- **Digest of messages.** Ask “what did I miss”, and the AI briefly retells what is new. You can reply right there.
+- **Reply without the assistant’s name.** When a message arrives, say “mark as read”, “open it” or “reply that I will be there in an hour”. The card shows what it heard.
+- **Block list.** Hides a chat, a program or notifications with a chosen word.
+- **Talking to AI.** You see who answers, this computer or the cloud, and switch with one click.
+- **Hands-free voice messages in Telegram,** a sound for new messages, and messages from Zvonok.
+- **Small things.** “What time is it in Tokyo”, “open the games section”, “take a screenshot of the site and send it to Masha”.
+
 ## 0.3.0, December 27, 2026
 
 **Files and screenshots to Telegram right from the island.** The paperclip in the reply field shows your latest screenshots, recordings, copied things and the shelf. You can drop a file on the card or paste it with Ctrl+V. Screenshots, recordings and the shelf now have a “Send to a chat” button. Up to 10 files go at once.
