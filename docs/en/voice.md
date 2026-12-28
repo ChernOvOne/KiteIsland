@@ -138,8 +138,11 @@ When it rings, say “stop” or “snooze for 10 minutes” after the assistant
 - “reply to him that I will be there in an hour”
 - “reply to him that I am late and send it”
 - “reply with a voice message”
+- “send Masha the last screenshot”
+- “take a screenshot and send it to Masha”
+- “send Masha the file from the shelf”
 
-Without “and send it”, a card with the text opens, and you send it yourself.
+Without “and send it”, a card with the text opens, and you send it yourself. You can name a file: “send Masha the file report”. The island shows a screenshot or a file first and asks whether to send it. Up to 10 files at once, with Telegram open.
 
 ## Write to someone
 
@@ -150,7 +153,7 @@ Without “and send it”, a card with the text opens, and you send it yourself.
 - “record a voice message for Masha”
 - “send Masha a voice note”
 
-Works with chats in open Telegram. The assistant asks before it sends: answer “send”, “draft” or “no”. In Discord it opens the chat, but cannot fill in the text.
+Works with chats in open Telegram. The assistant asks before it sends: answer “send”, “draft” or “no”. For a file there are two answers: “send” or “no”. In Discord it opens the chat but cannot fill in the text; a file goes to the clipboard for Ctrl+V.
 
 ## Screenshots
 
@@ -222,4 +225,4 @@ Make a command for a program, folder, site, action or ready text in the settings
 
 ## What it will not do
 
-It will not delete files, shut down the computer or touch your VPN, even if asked. It will not send a message without your consent. It does not click buttons or fill in forms on web pages.
+It will not delete files, shut down the computer or touch your VPN, even if asked. It will not send a message or a file without your consent. It does not click buttons or fill in forms on web pages.

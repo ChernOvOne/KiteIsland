@@ -6,7 +6,7 @@
 
 - Windows 10 (21H2 and later) or Windows 11, 64-bit. The island has been tested on Windows 11, but not yet on a real computer with Windows 10.
 - About 165 MB to download. Speech recognition is already inside, which is why the file is this big.
-- Speech recognition takes about 350 MB of memory while you talk to the assistant.
+- Speech recognition takes about 300 MB of memory. With the shortcut it is freed after three quiet minutes. When you call the assistant by name, the “Save memory” switch in Assistant, Voice does the same: the first request after silence is then heard about two seconds later.
 - Your own AI, if you want it: another 1.2 or 2.7 GB on the disk. The exact model needs a graphics card with at least 4 GB of memory.
 
 ## Install
@@ -27,7 +27,7 @@
 Each release lists SHA-256 checksums. To compare, open PowerShell in the folder with the file and run:
 
 ```powershell
-Get-FileHash .\KiteDynamic_0.2.0_x64-setup.exe
+Get-FileHash .\KiteDynamic_0.3.0_x64-setup.exe
 ```
 
 The `Hash` line must match the one in the release description. Upper and lower case do not matter.

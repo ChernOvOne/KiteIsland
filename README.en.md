@@ -80,7 +80,15 @@ News from Telegram, Discord and other messengers arrives as a card. In Telegram 
 
 <img src="images/en/messages.webp" alt="A new message card with a reply field">
 
-<img src="images/en/messages-list.webp" alt="The list of unread messages">
+Screenshots and files go there too. The paperclip in the reply field shows your latest screenshots, recordings, copied things and the shelf. You can drop a file on the card or paste it with <kbd>Ctrl</kbd> + <kbd>V</kbd>, and screenshots, recordings and the shelf have a “Send to a chat” button.
+
+<img src="images/en/attach.webp" alt="Two pictures attached to a reply: below the field, a strip of recent things and a button to choose a file">
+
+Or just ask: “send Masha the last screenshot”, “take a screenshot and send it to Masha”, “send Masha the file report”. The assistant shows what it found and asks whether to send it.
+
+<img src="images/en/send.webp" alt="The assistant shows a screenshot with a caption and asks: “Send to Masha?”">
+
+For Discord it opens the chat and puts the file on the clipboard, so you only press <kbd>Ctrl</kbd> + <kbd>V</kbd>.
 
 ## Notes, reminders, timers
 
@@ -104,9 +112,13 @@ QR codes and text straight from the screen: you see a link before you open it, a
 
 <img src="images/en/read.webp" alt="A link from a QR code and text read from the screen">
 
+Everything you captured is on one screen: open, edit, send to a chat, put on the shelf or delete. You can set aside or delete several at once.
+
+<img src="images/en/gallery.webp" alt="All screenshots and recordings on one screen">
+
 ## Shelf and clipboard
 
-Hold a file over the capsule and it goes on the shelf. Later, drag it from there into an email, a chat or a folder. Screen recordings land there by themselves.
+Hold a file over the capsule and it goes on the shelf. Later, drag it from there into an email, a chat or a folder. Screen recordings land there by themselves. Pictures, videos, PDF and SVG files show what is inside.
 
 <img src="images/en/shelf.webp" alt="The shelf: screenshots, documents, a screen recording and folders">
 
@@ -134,9 +146,9 @@ Send the music to the speakers and the call to the headphones. Each program has 
 
 ## Weather
 
-The forecast by the hour and for the week: in the capsule, on the panel and by voice. Ask “will it rain” or “weather tomorrow in London”. The icons are alive: snow falls, lightning flashes.
+The forecast by the hour and for the week: in the capsule, on the panel and by voice. The compass shows where the wind comes from and how hard it blows, and the arc shows where the sun is and how long is left until sunset. Ask “will it rain” or “weather tomorrow in London”.
 
-<img src="images/en/weather.webp" alt="The week ahead in a light theme">
+<img src="images/en/weather.webp" alt="The week ahead, a wind compass and the path of the sun">
 
 ## Looks
 

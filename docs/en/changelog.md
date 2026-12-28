@@ -2,6 +2,20 @@
 
 [Back to the description](../../README.en.md) &nbsp;&nbsp; [Русский](../../CHANGELOG.md)
 
+## 0.3.0, December 27, 2026
+
+**Files and screenshots to Telegram right from the island.** The paperclip in the reply field shows your latest screenshots, recordings, copied things and the shelf. You can drop a file on the card or paste it with Ctrl+V. Screenshots, recordings and the shelf now have a “Send to a chat” button. Up to 10 files go at once.
+
+**Sending by voice.** “Send Masha the last screenshot”, “take a screenshot and send it to Masha”, “send Masha the file report”. The assistant shows what it found and asks whether to send it. For Discord it opens the chat and puts the file on the clipboard.
+
+**Capture.** One screen with all screenshots and recordings. Open, edit, send, set aside or delete right from the block. The bin deletes with one click.
+
+**The shelf.** You see what is inside SVG, PDF and WebP files, and logos with a transparent background no longer get lost on a dark tile.
+
+**Weather.** A wind compass and the path of the sun. Cloud cover, fog, dew point, day length, moon phase and, where the service gives them, wind gusts.
+
+**Memory.** Your own AI takes less room and closes after three idle minutes. The “Save memory” switch frees speech recognition too while it is quiet.
+
 ## 0.2.0, December 27, 2026
 
 **An assistant with a voice.** Call it with a shortcut or by name; your computer recognises the speech itself. It opens and closes programs, tabs and files, plays songs, films and clips, changes the volume, sets timers and answers about the weather. When it needs to ask, it asks and listens for the answer.

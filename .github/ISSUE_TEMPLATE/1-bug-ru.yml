@@ -22,7 +22,7 @@ body:
     attributes:
       label: Версия Kite Dynamic
       description: Настройки, раздел «О программе»
-      placeholder: 0.2.0
+      placeholder: 0.3.0
     validations:
       required: true
   - type: dropdown

@@ -38,6 +38,14 @@ In Telegram open Settings, Notifications and Sounds, and turn on “Use Windows 
 
 The second pop-up is shown by Windows in the corner of the screen. The Messages module page has a button that opens its settings: turn off banners for the messenger there.
 
+### A file did not go to Telegram
+
+The Telegram window attaches the file, so the program has to be open. The file must not be empty or bigger than 2 GB, and instead of a folder choose the files inside it. If attaching fails, the chat stays open and you can send it right there.
+
+### The island takes a lot of memory
+
+Your own AI needs the most: it closes by itself after three idle minutes. Speech recognition keeps about 300 MB more if the assistant waits for its name. The “Save memory” switch frees them: Assistant, Voice.
+
 ### A song does not start
 
 Check that the Yandex Music app is installed and you are signed in. If you listen to files on your computer, the assistant finds them by itself.
