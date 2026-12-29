@@ -27,7 +27,7 @@
 The release page shows a SHA-256 checksum next to each file. To compare, open PowerShell in the folder with the file and run:
 
 ```powershell
-Get-FileHash .\KiteDynamic_0.5.0_x64-setup.exe
+Get-FileHash .\KiteDynamic_0.6.0_x64-setup.exe
 ```
 
 The `Hash` line must match the one on the release page. Upper and lower case do not matter.
@@ -43,4 +43,5 @@ If the island is already installed and you want to update it by hand, the small 
 Open Windows Settings, Apps, find Kite Dynamic and choose Uninstall.
 
 - Speech recognition and your own AI are removed together with the program.
+- If you allowed programs to start without the Windows prompt, those permissions are taken back too. Windows asks about it once.
 - Settings, notes and history stay in case you come back. To erase them too, tick “Delete the application data” in the uninstall window.

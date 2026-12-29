@@ -2,6 +2,18 @@
 
 [Back to the description](../../README.en.md) &nbsp;&nbsp; [Русский](../../CHANGELOG.md)
 
+## 0.6.0, December 29, 2026
+
+- **Modes.** Several things with one phrase, a button, or by themselves together with a game: Do not disturb, sound, programs. Turn the mode off or close the game, and everything goes back.
+- **Games.** “Start the game” finds games from Steam, Epic Games, GOG and Ubisoft Connect and presses “Play” or “Update” in the launcher itself.
+- **No Windows prompt.** Allow a program that needs administrator rights once, and it opens right away from then on.
+- **Downloads.** What is downloading, how long is left and how fast: browsers, Steam and torrents (qBittorrent, µTorrent, BitTorrent, Transmission, Deluge).
+- **“Play music”** opens the player itself. Without Yandex Music, songs play on YouTube.
+- **Sound devices** are understood by any name, and the island warns you when another program has taken the device.
+- **The message card** listens all the time it is on the screen, for groups too.
+- **Block list and Do not disturb** in plain words: “add this notification to the block list”.
+- **The built-in AI** frees the video memory after a minute without work; you can change how long it waits.
+
 ## 0.5.0, December 28, 2026
 
 - **The computer by voice.** “Shut down the computer in an hour”, “brightness 70”, “keep the computer awake”, “how much free space on the disk”, “empty the recycle bin”. It asks and shows a countdown before shutting down. The same is available as a section of the island.

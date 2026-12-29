@@ -17,6 +17,9 @@ In short: your speech, screenshots, clipboard, notes and messages stay with you.
 | Messages | Taken from Windows notifications and kept only in memory until they are read. They never go to the disk. By default the AI on this computer makes the digest. |
 | Assistant memory | A file on this computer: the latest actions, your own words and what you asked to remember. It holds no message texts and is never sent to an AI service. |
 | Notes and reminders | A file on this computer. |
+| Downloads | The island looks at unfinished files, the Steam log and the lists of torrent clients. It does not read browser history or addresses, and forgets the list of downloads when it restarts. |
+| Games | Names of recent games, to offer them for a mode. |
+| Programs without the Windows prompt | Windows keeps the list of programs you allowed. It cannot be changed without administrator rights, nor by voice. |
 | Conversations with your own AI | The model runs on this computer and sends nothing anywhere. |
 | Keys for AI services | Windows keeps them in Credential Manager. |
 

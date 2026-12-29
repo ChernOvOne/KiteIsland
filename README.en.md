@@ -116,6 +116,16 @@ Everything you captured is on one screen: open, edit, send to a chat, put on the
 
 <img src="images/en/gallery.webp" alt="All screenshots and recordings on one screen">
 
+## Games and modes
+
+“Start World of Tanks”: the island finds the game, opens its launcher and presses “Play” itself, or “Update” first if needed. Games from Steam, Epic Games, GOG and Ubisoft Connect are found even without a shortcut. It never presses anything inside the game.
+
+A mode does several things at once: Do not disturb, sound to the headphones, the programs you need. Turn it on with a phrase, a button or together with a game. Close the game, and everything is back as it was.
+
+## Downloads
+
+While something is downloading, the capsule shows a sign with the percentage: browsers, Steam and torrents. The island tells how long is left, and when the file is ready, it offers to open it, show it in its folder or put it on the shelf. Nothing has to be turned on in the torrent client.
+
 ## Shelf and clipboard
 
 Hold a file over the capsule and it goes on the shelf. Later, drag it from there into an email, a chat or a folder. Screen recordings land there by themselves. Pictures, videos, PDF and SVG files show what is inside.
