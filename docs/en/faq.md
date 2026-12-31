@@ -44,7 +44,7 @@ The Telegram window attaches the file, so the program has to be open. The file m
 
 ### The island takes a lot of memory
 
-Your own AI needs the most: it closes by itself after three idle minutes. Speech recognition keeps about 300 MB more if the assistant waits for its name. The “Save memory” switch frees them: Assistant, Voice.
+Your own AI needs the most: it closes by itself after an idle minute. Speech recognition keeps about 300 MB more if the assistant waits for its name. The “Save memory” switch frees them: Assistant, Voice.
 
 ### A song does not start
 

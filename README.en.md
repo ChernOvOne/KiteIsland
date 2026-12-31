@@ -130,6 +130,8 @@ While something is downloading, the capsule shows a sign with the percentage: br
 
 Hold a file over the capsule and it goes on the shelf. Later, drag it from there into an email, a chat or a folder. Screen recordings land there by themselves. Pictures, videos, PDF and SVG files show what is inside.
 
+Need a file on your phone? Point its camera at the QR code from the shelf or send a link to a chat.
+
 <img src="images/en/shelf.webp" alt="The shelf: screenshots, documents, a screen recording and folders">
 
 The clipboard remembers the text, links, pictures and files you copied. Find an entry, correct it, pin it.

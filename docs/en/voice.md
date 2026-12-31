@@ -14,7 +14,7 @@ You do not have to repeat these word for word: they are examples, and similar ph
 
 With an AI: “why is the sky blue”, “how much smaller is Mars than Earth”.
 
-You can say two requests in a row: “play music and volume 30”. When the assistant shows a list, answer “the second one”, “the last one” or part of the name. No need to call it again.
+You can say up to seven requests in a row: “open Telegram, volume 30 and set a timer for 10 minutes”. When the assistant shows a list, answer “the second one”, “the last one” or part of the name. No need to call it again.
 
 ## Music
 
@@ -200,6 +200,9 @@ Works with chats in open Telegram. The assistant asks before it sends: answer �
 - “put the screenshot on the shelf”
 - “put the last recording on the shelf”
 - “put this on the shelf”
+- “send the last screenshot to my phone”
+- “send this to my phone over the internet”
+- “get a file from my phone”
 
 ## Clipboard
 

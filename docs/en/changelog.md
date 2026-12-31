@@ -2,6 +2,16 @@
 
 [Back to the description](../../README.en.md) &nbsp;&nbsp; [Русский](../../CHANGELOG.md)
 
+## 0.6.1, December 31, 2026
+
+- **Requests over music.** The assistant takes what the computer plays out of the microphone and hears you.
+- **People talking nearby** don’t get in the way: the request ends when you stop. You can say up to seven requests in a row.
+- **Files to your phone and back.** A QR code for the home network or over the internet, up to 2 GB at a time. No app on the phone.
+- **A link to a file** for any chat: it works for up to six hours while Kite is running.
+- **Two Yandex Music apps** on one computer: the one the island can control opens.
+- **Bluetooth and Wi-Fi** turn off from the Switches block.
+- **Torrent progress** no longer lags behind.
+
 ## 0.6.0, December 29, 2026
 
 - **Modes.** Several things with one phrase, a button, or by themselves together with a game: Do not disturb, sound, programs. Turn the mode off or close the game, and everything goes back.

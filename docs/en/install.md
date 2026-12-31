@@ -27,7 +27,7 @@
 The release page shows a SHA-256 checksum next to each file. To compare, open PowerShell in the folder with the file and run:
 
 ```powershell
-Get-FileHash .\KiteDynamic_0.6.0_x64-setup.exe
+Get-FileHash .\KiteDynamic_0.6.1_x64-setup.exe
 ```
 
 The `Hash` line must match the one on the release page. Upper and lower case do not matter.

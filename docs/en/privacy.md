@@ -8,7 +8,7 @@ In short: your speech, screenshots, clipboard, notes and messages stay with you.
 
 | What | How it is kept |
 | --- | --- |
-| Your voice | Recognised on this computer. The sound is not saved. |
+| Your voice | Recognised on this computer. To take the music out of the microphone, it is compared with what the computer plays. Neither is saved. |
 | Clipboard | The history is encrypted. Passwords from password managers are not remembered. |
 | Screenshots | Recent screenshots are encrypted. A screenshot becomes a file when you save it. To open or send an unsaved one, the island makes an ordinary copy and removes it the next time it starts. |
 | Text from a picture | Windows itself reads it. |
@@ -39,6 +39,7 @@ Don’t need the weather? Turn the module off, and it stops completely.
 - **Search, sites and video.** “Search the web” opens a results page in the browser, “open the site” checks whether the address exists, “play on youtube” looks for a clip on YouTube.
 - **A reply in a messenger.** Telegram itself sends it, and you do not sign in to your account on the island.
 - **A file or a screenshot in a chat.** Also through Telegram itself, and only after you press Send or agree aloud. For Discord the island only opens the chat and puts the file on the clipboard; you paste it.
+- **A file for your phone.** With a QR code it goes straight over your home network. If you pressed “Over the internet”, turned on “Start over the internet” or made a link, the file travels through the Kite server. It is encrypted on your computer first, and the key exists only in the code and the link: the server sees the size, but not the file or its name, and stores nothing. Anyone you give the link to can open it.
 - **Downloading your own AI.** The model (Hugging Face or ModelScope) and the engine (GitHub) are downloaded once. After that no internet is needed.
 
 ## If you connected an AI service

@@ -121,6 +121,9 @@ Ready-made sections: Work, Capture, Games, Music. You can also start with an emp
 - Files stay where they are; the shelf only remembers their places.
 - Pictures, videos, PDF and SVG files show what is inside, other files show the icon of their app. A logo with a transparent background gets a light or dark backing so that you can see it.
 - The “Send to a chat” button sends a file from the shelf to Telegram.
+- “To phone” shows a QR code: point the phone camera at it, and a page with a Download button opens. “From phone” works the other way; the files land on the shelf and in Downloads, From phone.
+- This code works on your home network. Phone away from home? Press “Over the internet”, and the code works from any network.
+- “Copy link” gives a link to the file for any chat. It works for up to six hours while Kite is running, and several people can download from it.
 - You can make folders on the shelf; they do not appear on the disk.
 
 ## The clipboard
@@ -144,7 +147,7 @@ Ready-made sections: Work, Capture, Games, Music. You can also start with an emp
 ## AI
 
 - Your own AI downloads once and works on this computer. The light model takes about 1.2 GB and suits any computer; the exact one takes about 2.7 GB and needs a graphics card with at least 4 GB of memory.
-- Your own AI takes memory while you talk to it and closes after three idle minutes.
+- Your own AI takes memory while you talk to it and closes after an idle minute. You can change how long it waits.
 - Services with a key: Gemini, Groq, OpenRouter, Claude, ChatGPT, DeepSeek, and also Ollama or your own server. Gemini, Groq and OpenRouter have free access.
 - You can attach a file or a picture to the conversation.
 
